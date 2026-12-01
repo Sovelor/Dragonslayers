@@ -26,6 +26,7 @@ He led the people of Brost to Staufen Manor, demanding the heads of the Staufens
 ## Appearances
 %% auto:appearances %%
 - [[Session 013 - The Chosen of the Flame]]: leads the people of Brost to the manor; Lord Vandrik surrenders to him
+- [[Session 014 - Fire and Ice]]: hears the Company's report and asks them to investigate the burned grove near the city
 %% /auto:appearances %%
 
 ## Links

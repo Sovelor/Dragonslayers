@@ -33,6 +33,7 @@ tags:
 - [[Session 008 - Finding the Sect's Prison]] · 2026-05-15
 - [[Session 012 - The Ritual of the Flame]] · 2026-10-10
 - [[Session 013 - The Chosen of the Flame]] · 2026-11-14
+- [[Session 014 - Fire and Ice]] · 2026-11-28
 
 ## Locations
 [[The Butterfly's Horseshoe]]

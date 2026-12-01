@@ -163,7 +163,7 @@ Azhyra tells Edric that she burned the reports, and that he should be brief in h
 
 Sarena answered that they protect it and that it is the **<u>Vampire Killer (Σφαγέας των Βρικολάκων)</u>**. It was made by the weaponsmith and inventor **<u>Rinal Kant Olfi</u>**. Galag's second-to-last mission. It is a lost weapon, which the Brotherhood asked Galag to hide. It is a safeguard for facing the armies of **Carmilla.**
 
-<u>Rumours – Legends</u> about the Vampire Killer: Lord Edgnar asked Galag to hide and secure it. He took it to his own city (Saiyaddar), and to protect it Mielikki (the city's goddess) hid it in the <u>Palm Cemetery</u>, where Nimue sent a spirit of nature to protect it.
+<u>Rumours – Legends</u> about the Vampire Killer: Lord Negnar asked Galag to hide and secure it. He took it to his own city (Saiyaddar), and to protect it Mielikki (the city's goddess) hid it in the <u>Palm Cemetery</u>, where Nimue sent a spirit of nature to protect it.
 
 Sarena asked Azhyra and Edric to look into it.
 

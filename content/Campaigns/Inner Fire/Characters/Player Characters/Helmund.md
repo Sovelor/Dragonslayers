@@ -30,6 +30,8 @@ movedFrom:
 ## Summary
 The youngest of the seven children of the noble House Staufen and a paladin of Tyr, the God of Justice: "The Last Hope of House Staufen". Sent away to train as a paladin, he escaped the terrible fate that awaited his family. The Griffon Company saved him from the Ritual of the Flame in Session 12, and in Session 13 he fought beside them against his possessed siblings and against [[Bergen]]. He has sworn to restore the honor of his family's name and to free the souls of his six siblings from Bergen's grasp.
 
+In Session 14 he calmed the vengeful crowd of Brost, joined the Griffon Company on his journey to restore his family's honour and his siblings' souls, gave up all his noble titles and proposed that the city elect a council. %% src:IF-S014 d9 %%
+
 ## Appearance
 As pictured in his portrait: a young man with short fair hair and blue eyes, in plate armour over chain mail, a white tabard bearing the scales of justice, and a white hooded cloak, with a longsword in his hand.
 
@@ -63,6 +65,7 @@ Upon his return, he discovered that his family's legacy had been corrupted by da
 ## Appearances
 %% auto:appearances %%
 - [[Session 013 - The Chosen of the Flame]]: strikes Bergen with Smite Evil; swears to clear the Staufen name and free his siblings' souls
+- [[Session 014 - Fire and Ice]]: calms the vengeful crowd, joins the Company, gives up his noble titles and proposes an elected council for Brost
 %% /auto:appearances %%
 
 ## Links

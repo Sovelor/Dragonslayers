@@ -46,16 +46,18 @@ She usually stays back, afraid to engage, but is very capable of taking action w
 - **Flaws:** fear and amnesia.
 
 ## Background
-She remembers nothing of her past except small pieces that come back to her at random. The last thing she remembers is her sister, **Saria**, calling for her, and the two of them leaving together for an unknown place.
+She remembers nothing of her past except small pieces that come back to her at random. The last thing she remembers is **Saria**, whom she calls her sister, calling for her, and the two of them leaving together for an unknown place.
 
 > [!info] Rumours and open mysteries
 > Who and where her sister is, and where she comes from, are still unknown.
 
 A second flashback shows her strict upbringing: children repeating "Blood and Death! We are the worthy ones! Death to the weak", a sun-elf teacher who repeated "You are the chosen ones!" and beat mistakes with a birch, and three older tieflings, led by a gray-skinned girl she thinks is her sister, who broke her wooden toy and beat her while she screamed "Saria, no!". %% src:IF-S005 d4 %%
 
-A third flashback (Session 7): her sister Saria, set against a younger, yellow tiefling by their teacher, incinerated the other child; when Lenόre tried to comfort her as she cried, Saria turned away from her in anger. Lenόre kept it to herself. %% src:IF-S007 d4 %%
+A third flashback (Session 7): Saria, set against a younger, yellow tiefling by their teacher, incinerated the other child; when Lenόre tried to comfort her as she cried, Saria turned away from her in anger. Lenόre kept it to herself. %% src:IF-S007 d4 %%
 
 On the road back to New Keep (Session 8) she finally admitted her flashbacks to the party. At the sect's prison, by a lava pit, she remembered Saria holding her face to a fire on the teacher's order ("You need to let go of your weaknesses. Don't waste the legacy of your blood."); on the way back, the teacher torturing her and telling her that emotions are useless. %% src:IF-S008 d6 %%
+
+In Session 14 the archdevil **Levistus**, imprisoned in ice, revealed that he is her father, and she remembered the names of the eight **Demonfey**, the children of the archdevils of the Nine Hells; she is "the Frozen Soul". Saria, whom she grew up calling her sister, is not her sister by blood: she is **Saria del'Ar Drageth**, "Iron", the daughter of Dispater, a fellow Demonfey raised under the same circumstances. Her mother was a gifted sun-elf evocation wizard of Myth Drannor who, with her parents and the king's advisors, made a pact with the archdevils to create half-elf, half-devil children; she became Levistus's wife. Her first child went mad with power and was killed; the second was Lenόre's brother **Nor**, whom Levistus says Lenόre killed. Her mother saw her as a tool, not a child, and gave her to the teacher when Myth Drannor fell. %% src:IF-S014 d7 %%
 
 ## Goals & fears
 **Goals:** to regain her lost memory, to taste all the pastry she can, and to read as many books as possible.
@@ -63,12 +65,16 @@ On the road back to New Keep (Session 8) she finally admitted her flashbacks to 
 
 ## Relationships
 - [[Oscar]]: her viper familiar and her bond
-- **Saria:** her sister
+- **Saria:** the girl she grew up calling her sister, though she is not her sister by blood
 - [[Nyra]]: friend and protector
 - [[Meive]]: friend
 - [[Grafin]]: friend
 - **Skythane:** the group's friendly griffin pet
 - **Enemy:** her old teacher
+- **Levistus:** her father, an archdevil imprisoned in ice in the Prison of the Divided Maw; he has often spoken through [[Oscar]], asks her to free him and warns her not to trust "her" (Session 14) %% src:IF-S014 d13 %%
+- **Her mother:** a sun-elf evocation wizard of Myth Drannor, Levistus's wife, who saw her as a tool rather than a child and gave her to her teacher when the city fell (Session 14) %% src:IF-S014 d14 %%
+- **Nor:** her brother, born shortly before her; Levistus says she killed him, and she does not know whether because she had to or because she wanted to (Session 14) %% src:IF-S014 d15 %%
+- **The Demonfey:** her other "siblings", the children of the archdevils, whom Levistus offers to help her eliminate (Session 14) %% src:IF-S014 d16 %%
 
 ## Notable items
 - **Small signet ring:** unknown origin and properties
@@ -87,6 +93,7 @@ On the road back to New Keep (Session 8) she finally admitted her flashbacks to 
 - [[Session 007 - The Cursed Shield and the Broom]]: has a flashback of Saria incinerating a younger tiefling on the teacher's order; distracts Toby with a late-night snack while Nyra touches the shield
 - [[Session 008 - Finding the Sect's Prison]]: admits her flashbacks to the party; her icy magic helps against the skeletons; two more flashbacks of Saria and the teacher
 - [[Session 012 - The Ritual of the Flame]]: steps forward and hurls a ray of lightning at a demon; intimidates the servant boys in the stables to help them, and feels guilty afterwards
+- [[Session 014 - Fire and Ice]]: revisits her memory of the cursed book, meets Mellal and her father Levistus, and remembers the eight Demonfey and her mother; wakes in a frozen fury
 %% /auto:appearances %%
 
 ## Links
