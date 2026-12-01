@@ -33,6 +33,7 @@ A tall woman with pointed ears and a head of living flame for hair, her skin glo
 ## Appearances
 %% auto:appearances %%
 - [[Session 013 - The Chosen of the Flame]]: arrives through a flaming Gate, accepts Bergen as her Chosen and warns the Company
+- [[Session 014 - Fire and Ice]]: seen in Lenόre's vision with her two sisters, as one of Mellal's three daughters
 %% /auto:appearances %%
 
 ## Links

@@ -25,6 +25,7 @@ A sea hag, called "lady of the Marshes" in a letter found on her, who led the cr
 
 ## Appearances
 %% auto:appearances %%
+- [[Session 001 - Shipwrecked in Unknown Lands]]: in Thoriel's player's account (which places the lighthouse in this session), a green hag met on the way to the real lighthouse
 - [[Session 002 - The Pearl Lighthouse]]: poses as a castaway, then fights the party at the top of the lighthouse; beheaded by Thraldour
 %% /auto:appearances %%
 

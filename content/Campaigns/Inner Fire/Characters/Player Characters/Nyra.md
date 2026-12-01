@@ -50,6 +50,7 @@ Some years later, coming back from her daily training in the forest, she saw the
 - [[Meive]]: friend and ally
 - **Grafin**: friend and ally
 - **Lenόre**: friend and ally; in a way, under Nyra's protection
+- **Scoldris Emberfist**, a fire genasi: her best friend from the monastery, whom she found again in Brost (Session 14). %% src:IF-S014 d10 %%
 
 ## Affiliations
 - A faithful of [[Allalme Dragonborn|Allalme]]; trained at the monastery in the Stars Mountains, where the Sacred Willow of Allalme stands (Session 1)
@@ -72,6 +73,7 @@ Some years later, coming back from her daily training in the forest, she saw the
 - [[Session 008 - Finding the Sect's Prison]]: almost falls into the lava pit and is saved by her balance
 - [[Session 012 - The Ritual of the Flame]]: lures the disguised servant into view of her hidden allies in the manor corridor, gives a healing potion to the tortured Varros, and bluffs Jack Staufen
 - [[Session 013 - The Chosen of the Flame]]: with Grafin, tells Helmund everything that happened, without evasion
+- [[Session 014 - Fire and Ice]]: stays curled at Lenόre's feet; finds her best friend from the monastery, Scoldris Emberfist
 %% /auto:appearances %%
 
 ## Links

@@ -96,6 +96,7 @@ The Zhentarim and the other dark organisations are everywhere, move fast, and ha
 ## Appearances
 %% auto:appearances %%
 - [[Session 011 - Blood Ties|NB · Session 011 - Blood Ties]]: Selina and Azhyra report to its Golden Sand Branch in Saiyaddar
+- [[Session 014 - Fire and Ice|IF · Session 014 - Fire and Ice]]: Vael sends the Griffon Company to its branch in Baldur's Gate, to find Garpask
 %% /auto:appearances %%
 
 ## Links

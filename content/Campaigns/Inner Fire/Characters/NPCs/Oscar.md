@@ -26,6 +26,8 @@ tags:
 ## Summary
 A blue viper, the familiar of **[[Lenor|Lenόre Bèliath]]**. He is always wrapped around her horns or her neck, blending in and hidden.
 
+In Session 14 Oscar spoke in a voice not his own and was called **Levistus**; Levistus, Lenόre's father, told her he has been Oscar "many times, yes. Not always. Only when my powers allowed it." %% src:IF-S014 d8 %%
+
 ## Appearance
 A blue viper.
 
@@ -33,6 +35,7 @@ A blue viper.
 %% auto:appearances %%
 - [[Session 003 - Spiders!]]: introduced as Lenόre's hidden familiar
 - [[Session 007 - The Cursed Shield and the Broom]]: watches over Nyra while she rests
+- [[Session 014 - Fire and Ice]]: speaks in a voice not his own and is called Levistus; Helmund sees him whispering to the sleeping Lenόre
 %% /auto:appearances %%
 
 ## Links
