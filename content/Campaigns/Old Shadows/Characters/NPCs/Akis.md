@@ -70,6 +70,31 @@ When Rockgar abandoned Splendarrmornn, Akis went with him and was the only compa
 
 ## Appearances
 %% auto:appearances %%
+- [[Session 004 - Of Shadows, Silver, and the Six]]: with Petros
+- [[Session 005 - The Day the Bells Were Silenced]]: with Petros
+- [[Session 006 - The Day After the Storm]]: leaves a slip with one word, Squirm, on General Farsi's chair
+- [[Session 007 - The Night After the Bell Rang]]: with Petros
+- [[Session 008 - The Last Goodbye]]: with Petros
+- [[Session 009 - On Leaving and Returning]]: with Petros
+- [[Session 010 - Whispers in the Deep]]: with Petros
+- [[Session 011 - Here Rest the Warriors of Khudrukhar]]: flees from the well
+- [[Session 012 - Under the Zone of Truth]]: darkness pours out of him and a violet-eyed woman appears
+- [[Session 013 - Damp Stone and Old Sins]]: the duergar leader recognises him and tries to seize him
+- [[Session 014 - Not Alone This Time]]: warns Petros that what lies ahead is like the day the mountain fell
+- [[Session 015 - The Thirteenth Son]]: with Petros
+- [[Session 016 - The Forge Gitterháv]]: warns Petros about the chasm behind the forge
+- [[Session 017 - When the Darkness Fell]]: possessed when given to Arta; orders her to kill the Six
+- [[Session 018 - The Felling of a Dragon]]: with Petros
+- [[Session 019 - A Game of Dice and Souls]]: with Petros
+- [[Session 020 - Of Friends Old and New]]: with Petros
+- [[Session 021 - Back in Brindinford]]: the druids give him a small magical bag
+- [[Session 022 - The Day of Three Tests]]: with Petros
+- [[Session 023 - The Road, the Coin and the Grave]]: the Prophet says she could take what is hers at any moment
+- [[Session 024 - The Night Before Triboar]]: Thoriel sees him watching her, smiling, his eyes burning violet
+- [[Session 025 - Masks on Masks on Masks]]: with Petros
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: with Petros
+- [[Session 027 - The Dragon and the Brain]]: with Petros
+- [[Session 028 - Homecoming]]: the Keepers of Secrets want the last fragment of shadow within him
 - [[Session 029 - The Descent into the Shadow]]: loses his shadow to the Prophet
 - [[Session 030 - Shar is Dead!]]: carried across the White Tunnel by Thoriel, after losing his shadow
 %% /auto:appearances %%

@@ -37,7 +37,7 @@ Eccentric, witty and relentlessly cheerful, Petros hides a deeply troubled soul 
 - **Flaw:** guilt. He mistakes suffering for atonement, believing that forgiving himself would mean forgetting those he failed.
 
 ## Background
-Petros Axinakis was born Rockgar Pickaxeson, son of Rurik (a senior mine overseer) and Marnil (an architectural engineer) Pickaxeson, in the dwarven city of Splendarrmornn in the mountain kingdom of Ammarindar. His fascination with stone led him to the city's College of Transmutation, where, a miner's son with a provincial accent, he found that making people laugh worked better than demanding respect. He became an accomplished transmuter and believed no problem could resist enough knowledge, preparation and a properly applied spell.
+Petros Axinakis was born Rockgar Pickaxeson, son of Rurik (a senior mine overseer) and Marnil (an architectural engineer) Pickaxeson, in the dwarven city of Splendarrmornn in the mountain kingdom of Amarindar. His fascination with stone led him to the city's College of Transmutation, where, a miner's son with a provincial accent, he found that making people laugh worked better than demanding respect. He became an accomplished transmuter and believed no problem could resist enough knowledge, preparation and a properly applied spell.
 By the time he was Mining Overseer he was known among his miners as Rockgar Stoneface, with an almost unreasonable insistence on safety. Two years before his adventures began, a map with no sender's name and a broken seal appeared on his desk, showing a long-forgotten passage. He led a crew of fifty dwarves, among them his closest family friend Ruby Metallson, into what became Tunnel Five. Deep within they found a door that looked dwarven but was subtly wrong, its runes crooked and mirrored. He opened it. Beyond lay a darkness that seemed to consume the very certainty of existence. Ruby shouted for him to collapse the passage and Rockgar obeyed, turning the stone above them to mud and back to rock. Fifty dwarves died; only Rockgar, Ruby and his rat Akis survived. Whether the collapse saved Splendarrmornn from something worse is unknown.
 The official report, submitted by Ruby, recorded that Rockgar had died heroically. There was a funeral with an empty coffin. Rockgar could not bring himself to return: he shaved his beard, took the human-sounding name Petros Axinakis (*Petros* means stone, and *Axinakis* keeps something of the pickaxe) and left Splendarrmornn. Where Rockgar had demanded respect, Petros sought laughter; where Rockgar had believed he could control the world, Petros placed his faith in Fate and in Mystra.
 Every night he lights four candles (the first crack, the wrong echo, the silence and the names), sets out a silver bowl of cold water, shaves his head and face, and recites the names of the fifty dwarves who died under his command. Akis, once a white rat, began changing after the collapse: his fur darkened from grey to black and his eyes sometimes reflect a faint violet light, though magical examination found nothing.
@@ -82,9 +82,36 @@ In Session 2 he officially became a member of the party. %% src:OS-S002 d4 %%
 %% auto:appearances %%
 - [[Session 001 - Shipwrecked in Unknown Lands]]: another castaway of *The Dragon Turtle*, he follows the five survivors to their camp that night and joins them
 - [[Session 002 - The Pearl Lighthouse]]: officially joins the party; his tricks win the lighthouse and destroy the demilich (MVP)
+- [[Session 003 - Dry Lakes and a Sponge]]: receives the Eversoaking Sponge, the magic sponge that drained the lakes
+- [[Session 004 - Of Shadows, Silver, and the Six]]: in Brindinford with the party; the group names itself the Incredible Six
+- [[Session 005 - The Day the Bells Were Silenced]]: kills the Blessed One with a second fireball in Brindinford's bell tower
+- [[Session 006 - The Day After the Storm]]: feast at the Stony Gaze Tavern; caught in the cone-of-cold ambush
+- [[Session 007 - The Night After the Bell Rang]]: disguised as General Farsi; meets Tiberius in the prison
+- [[Session 008 - The Last Goodbye]]: sings "The Last Goodbye" with Arta; his grease frees Thraldour from Axom; seven bursts of fireworks over the freed city
+- [[Session 009 - On Leaving and Returning]]: reads Arta's thoughts and sees a violet-eyed woman who calls him Rockgar; receives the Enchiridion of the Black Forge from Soma
+- [[Session 010 - Whispers in the Deep]]: finds the hidden path to Khudrukhar; his pyrotechnics send an orc barbarian into the chasm
+- [[Session 011 - Here Rest the Warriors of Khudrukhar]]: becomes an earth elemental to fight a basilisk
+- [[Session 012 - Under the Zone of Truth]]: admits that something from the mines slipped into Akis
+- [[Session 013 - Damp Stone and Old Sins]]: saves Arta's urgrosh from the river; secretly takes a glyph-key
+- [[Session 014 - Not Alone This Time]]: opens the sealed gate with the glyph-key ("Elves stink"); nearly turns back
+- [[Session 015 - The Thirteenth Son]]: his rope trick hides the Six; his feather fall saves Arta
+- [[Session 016 - The Forge Gitterháv]]: his grease drops a duergar sorcerer; shatters a sealed door
+- [[Session 017 - When the Darkness Fell]]: freezes before Nightscale; vows at the bottom of the Pit that he will not run again
+- [[Session 018 - The Felling of a Dragon]]: becomes a cryohydra and helps kill Nightscale
+- [[Session 019 - A Game of Dice and Souls]]: wins a game of dice for their souls against a demoness, who writes her true name on his wrist
+- [[Session 020 - Of Friends Old and New]]: goes through the letters from Khudrukhar
+- [[Session 021 - Back in Brindinford]]: joins the Order of Freedom on condition of access to its records about Tunnel No. 5
+- [[Session 022 - The Day of Three Tests]]: answers the sphinx's riddles with the Six
+- [[Session 023 - The Road, the Coin and the Grave]]: asks the Prophet for a prophecy; promises the council the Six will leave and return
+- [[Session 024 - The Night Before Triboar]]: on the road to Triboar; thinks of his family (Petros's journal)
+- [[Session 025 - Masks on Masks on Masks]]: receives a magic hat of disguise from Irophe Pemwee; in a vision hears "Thoon lives"
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: poses as "Calcolo Picconi"; Smanet takes his face
+- [[Session 027 - The Dragon and the Brain]]: stops the creature's retreat with a solid fog; takes a scroll of teleportation
+- [[Session 028 - Homecoming]]: returns to Splendarrmornn and is reunited with his family; refuses to give up Akis; learns of Garagos's six Shadow Swords
 - [[Session 029 - The Descent into the Shadow]]: faces the ghosts of Tunnel 5; Hecate takes the shadow from Akis
 - [[Session 030 - Shar is Dead!]]: the 49 dwarves of Tunnel No. 5 forgive Rockgar; talks an Elder Xorn into letting the Six pass
 - [[Session 031 - The Fall of the Dragon!]]: reunited with Ruby Metallson in the Keepers' torture chamber; the Keepers want the last piece he holds
+- [[Session 032 - The Evil at Hand]]: reads the barrows' inscriptions as bare Undercity names
 %% /auto:appearances %%
 
 ## Gallery

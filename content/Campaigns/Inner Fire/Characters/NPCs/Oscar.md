@@ -26,7 +26,7 @@ tags:
 ## Summary
 A blue viper, the familiar of **[[Lenor|Lenόre Bèliath]]**. He is always wrapped around her horns or her neck, blending in and hidden.
 
-In Session 14 Oscar spoke in a voice not his own and was called **Levistus**; Levistus, Lenόre's father, told her he has been Oscar "many times, yes. Not always. Only when my powers allowed it." %% src:IF-S014 d8 %%
+In Session 14 Oscar spoke in a voice not his own and was called **Levistus**. Oscar is not Levistus: Levistus, Lenόre's father, uses his powers to speak to his daughter through Oscar. He told her he has been Oscar "many times, yes. Not always. Only when my powers allowed it." %% src:IF-S014 d8 %%
 
 ## Appearance
 A blue viper.

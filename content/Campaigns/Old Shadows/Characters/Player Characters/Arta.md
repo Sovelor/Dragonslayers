@@ -56,6 +56,8 @@ The climbing wall beneath the Church of Shar was a trial for the Keepers' traine
 
 **Kupra**, daughter of Grukkag, was Arta's childhood friend and rival, and called herself Arta's "sister", though Arta does not remember her; Kupra built a flesh golem in Arta's likeness and named it "Arta". Arta is slowly regaining pieces of her lost memory (Session 31). %% src:OS-S031 d13 %%
 
+Her memories, taken by Hecate's runes, returned at the Tower of the Eclipse: her mother wore Shar's symbol and taught her about the Keepers of Secrets; on her 46th birthday her father, Bjorn, told her he was a Keeper and that Shar was dead; months later Grukkag led her to a ritual where Bjorn's sword drained the souls of twenty Keepers, her mother among them, and Hecate made her forget. %% src:OS-S032 d12 %%
+
 ## Goals & fears
 - To uncover the truth of her forgotten childhood, recover her lost memories and learn what happened to her mother.
 - To confront Björn: why he hid so much, what part the Keepers played in her life, and whether anything of the father she once knew remains under his devotion to Shar.
@@ -88,9 +90,35 @@ The climbing wall beneath the Church of Shar was a trial for the Keepers' traine
 
 ## Appearances
 %% auto:appearances %%
+- [[Session 004 - Of Shadows, Silver, and the Six]]: in Brindinford with the party; the group names itself the Incredible Six
+- [[Session 005 - The Day the Bells Were Silenced]]: fights the wererats and gargoyles of the bell tower
+- [[Session 006 - The Day After the Storm]]: arm-wrestling at the feast; fights the ogre mage's ambush
+- [[Session 007 - The Night After the Bell Rang]]: fights the bone devils in Brindinford's prison
+- [[Session 008 - The Last Goodbye]]: sings "The Last Goodbye"; tears Axom off Thraldour; kills the ogre mage with Aya and Thoriel
+- [[Session 009 - On Leaving and Returning]]: screams as shadow pours out when Petros reads her thoughts
+- [[Session 010 - Whispers in the Deep]]: kills a bound orc sentry; fights a hill giant's dire boars
+- [[Session 011 - Here Rest the Warriors of Khudrukhar]]: sees a shadowy hand in a well
+- [[Session 012 - Under the Zone of Truth]]: tells of her mother's death and her father's cult, the Keepers of Secrets; receives three silver star beard trinkets
+- [[Session 013 - Damp Stone and Old Sins]]: kills the duergar leader
+- [[Session 014 - Not Alone This Time]]: comforts two blind dwarves of the Splendarrmornn colony team
+- [[Session 015 - The Thirteenth Son]]: drops on two duergar guards with Rusk; seized by a mirror-creature
+- [[Session 016 - The Forge Gitterháv]]: sings a dwarven war-song with Thraldour
+- [[Session 017 - When the Darkness Fell]]: raises her urgrosh against Petros under the shadow's hold
+- [[Session 018 - The Felling of a Dragon]]: flees Nightscale's breath; takes Dimira's urgrosh
+- [[Session 019 - A Game of Dice and Souls]]: fights the demoness with Dimira's urgrosh
+- [[Session 020 - Of Friends Old and New]]: learns of a cipher letter signed by Bjorn Brottdottir; says her father was a baker
+- [[Session 021 - Back in Brindinford]]: celebrates at the Sharp-Blade Inn
+- [[Session 022 - The Day of Three Tests]]: solves the trial's locks and keys alone
+- [[Session 023 - The Road, the Coin and the Grave]]: struck aside by the Prophet in the vision
+- [[Session 024 - The Night Before Triboar]]: on the road from Brindinford
+- [[Session 025 - Masks on Masks on Masks]]: in Triboar disguised as a blonde-bearded dwarf guard; reveals she once hunted Rockgar there
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: goes with Petros and Marcus to the Network's meeting at the Six Windows Inn
+- [[Session 027 - The Dragon and the Brain]]: tracks Aradun; fights the crystal dragon
+- [[Session 028 - Homecoming]]: admits that Bjorn Brottdottir is her father
 - [[Session 029 - The Descent into the Shadow]]: visits her closed childhood home; remembers the sacred cave; her father asks her to join him
 - [[Session 030 - Shar is Dead!]]: guides the Six through the Keepers' trials; finds that the statue of Shar in Ereg Tal's tomb has been replaced
 - [[Session 031 - The Fall of the Dragon!]]: slowly regains her memory; meets Kupra, her forgotten childhood friend, and her golem "Arta"; strikes Kupra down with her urgrosh
+- [[Session 032 - The Evil at Hand]]: her lost memories return at the Tower of the Eclipse; kills Grukkag in the final fight, mocking his beliefs; takes the studded leather armour of +4 Strength (MVP)
 %% /auto:appearances %%
 
 ## Gallery

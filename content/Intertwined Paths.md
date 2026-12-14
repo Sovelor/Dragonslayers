@@ -20,7 +20,7 @@ The threads that run through more than one story of **Threads of Fate**: charact
 - [[World Chronology]]: when each campaign and side story takes place
 
 ## NPCs
-[[Mahaya (Lord of Time)]] · [[Lady Lavern]] · [[Vincent (Champion of the Balance)]]
+[[Mahaya (Lord of Time)]] · [[Lady Lavern]] · [[Vincent (Champion of the Balance)]] · [[Mellaal]]
 
 ## Locations
 *No pages yet.*

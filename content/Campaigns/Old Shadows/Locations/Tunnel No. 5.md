@@ -24,6 +24,11 @@ The site of the Collapse, in which 49 dwarf miners died under the supervision of
 
 ## Appearances
 %% auto:appearances %%
+- [[Session 014 - Not Alone This Time]]: mentioned: Akis likens what lies ahead to the day the mountain fell
+- [[Session 017 - When the Darkness Fell]]: mentioned: Petros freezes as he did in the tunnel
+- [[Session 021 - Back in Brindinford]]: mentioned: Petros asks for the Order's records about it
+- [[Session 024 - The Night Before Triboar]]: mentioned: Thoriel asks what touched Akis there
+- [[Session 028 - Homecoming]]: mentioned: Ruby Metallson, its only other survivor
 - [[Session 029 - The Descent into the Shadow]]: the ghosts of the 49 miners; Petros, Aya and Thoriel argue at its sealed door
 - [[Session 030 - Shar is Dead!]]: the 49 cursed dwarves are purified and forgive Rockgar
 - [[Session 031 - The Fall of the Dragon!]]: in the Keepers' lair, shadow comes out of a rift to the Shadowfell just as it did in Tunnel No. 5; Aya seals it

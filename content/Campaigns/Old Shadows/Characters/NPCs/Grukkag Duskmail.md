@@ -27,6 +27,7 @@ His daughter **Kupra** was a powerful sorcerer and, it seems, Arta's childhood f
 %% auto:appearances %%
 - [[Session 029 - The Descent into the Shadow]]: opens the way into the inner sanctum
 - [[Session 031 - The Fall of the Dragon!]]: mentioned: the Six find his lodgings, his exhibit hall and his notes; his daughter Kupra is killed
+- [[Session 032 - The Evil at Hand]]: in Arta's memories, led her to the ritual that took her memory; killed by Arta in the final fight
 %% /auto:appearances %%
 
 ## Links

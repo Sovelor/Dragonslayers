@@ -97,6 +97,11 @@ The Zhentarim and the other dark organisations are everywhere, move fast, and ha
 %% auto:appearances %%
 - [[Session 011 - Blood Ties|NB · Session 011 - Blood Ties]]: Selina and Azhyra report to its Golden Sand Branch in Saiyaddar
 - [[Session 014 - Fire and Ice|IF · Session 014 - Fire and Ice]]: Vael sends the Griffon Company to its branch in Baldur's Gate, to find Garpask
+- [[Session 020 - Of Friends Old and New|OS · Session 020 - Of Friends Old and New]]: Sarmitar, its agent, meets the Six
+- [[Session 021 - Back in Brindinford|OS · Session 021 - Back in Brindinford]]: Sarmitar invites the Six to join
+- [[Session 022 - The Day of Three Tests|OS · Session 022 - The Day of Three Tests]]: the Six pass the Rite of Passage before the sphinx Aeradun; first charge: Splendarrmornn
+- [[Session 025 - Masks on Masks on Masks|OS · Session 025 - Masks on Masks on Masks]]: its Triboar headquarters, the Lunar Star; Irophe and Marcus
+- [[Session 014 - Vanthus's Trap|AB · Session 014 - Vanthus's Trap]]: Melda suggests going to it to learn more about Mahaya
 %% /auto:appearances %%
 
 ## Links

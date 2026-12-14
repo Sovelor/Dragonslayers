@@ -8,6 +8,7 @@ translation: "[[Συνεδρία 002 - Ο Μαργαριταρένιος Φάρ�
 mvp: Petros (1 vote)
 contributors:
   - DM
+  - Thoriel's player
 tags:
   - session
   - dnd
@@ -30,6 +31,11 @@ At the top of the lighthouse the party faced Lycast and her magic cauldron, with
 
 On Lycast they found a parchment, a letter to her that speaks of **the Speaker** and of the hour of Judgement, and asks that the lighthouse keep working as planned (see below).
 
+Thoriel's player remembers what the party pieced together there: the creatures had held the place for a long time, and the lighthouse had not worked properly for months. Ships were lured onto the rocks, and the dead were harvested for food and loot; the redcaps and hags eat flesh and needed the bodies from the shore. The letter carried instructions from **the Blessed One**, a woman who seemed to be the one ordering the shipwrecks, and the party resolved to make the lighthouse work again to prevent more deaths.
+
+> [!warning] Conflicting accounts
+> Thoriel's player tells this session as part of her Session 1, and remembers some of it differently. For her, the lighthouse they fought through was not the real one but a false light set up by fish folk and goblins; in the DM's account the false lighthouse is a different place, which the party found in Session 3. She calls [[Lycast]] a green hag, where the DM has a sea hag. And she remembers redcaps and hags met on the way to the lighthouse, of which only three were found and defeated.
+
 Finally the party visited the tunnels beneath the lighthouse and faced undead creatures and a **mimic**. Four sea ghouls (*lacedons*) and the mimic caught them unprepared, and a **lesser demilich** stunned Aradun and Petros and toyed with **Havi**'s mind and memories. Aya used her divine power to turn the undead, reducing three of them to dust, and together with [[Thoriel]] destroyed the mimic. Then Aya channelled positive divine power into the demilich and, with the help of Thoriel's divine energy of nature, they suppressed its necromantic energy. That gave Petros, who had come to his senses, the chance to destroy it with *Magic Missile*. It was an extremely hard victory.
 
 **Key beats**
@@ -41,6 +47,7 @@ Finally the party visited the tunnels beneath the lighthouse and faced undead cr
 6. At the top, Petros traps Lycast's cauldron with *Rope Trick* and *Levitate*; Thraldour beheads her
 7. A letter on Lycast speaks of the Speaker and the hour of Judgement
 8. In the tunnels below, sea ghouls, a mimic and a lesser demilich; Petros destroys the demilich
+9. The party resolves to make the lighthouse work again, to prevent more shipwrecks (Thoriel's player)
 
 ## NPCs met
 - [[Lycast]]: a sea hag, "lady of the Marshes" in her letter, the leader of the creatures in the lighthouse. First met in the shape of a woman castaway, locked in a cage and pretending to be a prisoner. Beheaded by Thraldour
@@ -81,7 +88,8 @@ Finally the party visited the tunnels beneath the lighthouse and faced undead cr
 > *("My dear Lycast, lady of the Marshes, the hour of our rise draws near. The Speaker is ever closer. He wishes you to continue your work and the lighthouse to operate as we planned. Your reward will be worthy of your contribution. The hour of Judgement is here! The Speaker will guide us in the rise. The hour of Judgement is here!")*
 
 ## Open threads
-- [ ] Why did Lycast and her band put the lighthouse out of action?
+- [ ] Why did Lycast and her band put the lighthouse out of action? *(Thoriel's player: to lure ships onto the rocks and harvest the dead)*
+- [ ] Make the lighthouse work again *(Thoriel's player)*
 - [ ] Who is the Blessed One who sent her the letter?
 - [ ] Who is the Speaker, and what is the hour of Judgement?
 - [x] Where did Skrom go? He died at the top of the lighthouse, killed by Thoriel (DM)

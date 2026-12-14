@@ -22,7 +22,10 @@ tags:
 Appeared in Session 29 with [[Hecate the Prophet|Hecate]], [[Thalri]] and [[Bjorn Brottdottir]] in the chamber of the Shadow Altar.
 
 ## Appearances
+%% auto:appearances %%
 - [[Session 029 - The Descent into the Shadow]]: arrives with the Prophet at the Shadow Altar
+- [[Session 032 - The Evil at Hand]]: defeated by the Six in the final fight, alongside Grukkag
+%% /auto:appearances %%
 
 ## Links
 - [[Old Shadows]] · [[Hecate the Prophet]] · [[Thalri]]

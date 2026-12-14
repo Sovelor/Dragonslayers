@@ -43,7 +43,7 @@ At times her youth and inexperience make her stubborn, and she has outbursts of 
 ## Background
 Thoriel grew up in the Reaching Woods, a forest of thick young trees on the banks of the River Chionthar, living in complete isolation with her grandmother **Lahz' Akku**, an elf archdruid. Her grandmother kept a tea shop where they both lived and worked, a small sanctuary for passing travellers and Thoriel's only contact with other people, races and stories. Winters were harder, with fewer visitors and more dangerous creatures roaming free. Lahz' Akku always protected her, but kept many secrets and refused to tell them.
 
-Thoriel's parents, **Oarelion** (father) and **Vaelilan** (mother), left about 15 years ago on a travelling mission and have not returned; their only contact is an occasional postcard from the places they visit. She remembers them: once they all lived somewhere in a city, until they suddenly had to flee an attack by a black dragon. She was too young to remember the city's name. Her grandmother refuses to speak of her parents or their disappearance and changes the subject. One of the few things she has shared is that everyone in the family has the colours of the season they were born in, which explains Thoriel's green hair and eyes (born in spring).
+Thoriel's parents, **Oarelion** (father) and **Vaelilan** (mother), left about 10 years ago on a travelling mission and have not returned; their only contact is an occasional postcard from the places they visit. She remembers them: once they all lived somewhere in a city, until they suddenly had to flee an attack by a black dragon. She was too young to remember the city's name. Her grandmother refuses to speak of her parents or their disappearance and changes the subject. One of the few things she has shared is that everyone in the family has the colours of the season they were born in, which explains Thoriel's green hair and eyes (born in spring).
 
 Thoriel never had druidic powers, though her grandmother always made her study and prepare. Apart from Lahz' Akku and some travellers she was lonely, her only company the adventure books of the tea shop; she spent most of her free time in the butterfly conservatory her grandmother built her to make winter less dreary.
 
@@ -73,9 +73,36 @@ She wants, more than anything, to find her parents and go on an adventure with t
 %% auto:appearances %%
 - [[Session 001 - Shipwrecked in Unknown Lands]]: survives the wreck, travelling alone to learn what happened to her parents; fights the locathah as a jaguar
 - [[Session 002 - The Pearl Lighthouse]]: destroys the mimic with Aya and helps subdue the demilich
+- [[Session 003 - Dry Lakes and a Sponge]]: guides the party to the band's hideout; senses that the forest is sick; at a dried-up lake she speaks with a sparrow and promises to put the lakes right
+- [[Session 004 - Of Shadows, Silver, and the Six]]: in Brindinford with the party; the group names itself the Incredible Six
+- [[Session 005 - The Day the Bells Were Silenced]]: fights in the bell tower
+- [[Session 006 - The Day After the Storm]]: the druid grove refuses the Six
+- [[Session 007 - The Night After the Bell Rang]]: the grove refuses the Six again
+- [[Session 008 - The Last Goodbye]]: helps kill the ogre mage
+- [[Session 009 - On Leaving and Returning]]: named an honorary member of Brindinford's council with the Six
+- [[Session 010 - Whispers in the Deep]]: dreams of purple eyes beneath black water in Khudrukhar
+- [[Session 011 - Here Rest the Warriors of Khudrukhar]]: her summoned eagle blinds the basilisk
+- [[Session 012 - Under the Zone of Truth]]: dives into the shadow ooze wrapped in fire
+- [[Session 013 - Damp Stone and Old Sins]]: fights the duergar in Khudrukhar's prison
+- [[Session 014 - Not Alone This Time]]: rescues the blind dwarves with the Six
+- [[Session 015 - The Thirteenth Son]]: fights in Khudrukhar's throne room
+- [[Session 016 - The Forge Gitterháv]]: fights the allips
+- [[Session 017 - When the Darkness Fell]]: flees into the Pit with the Six
+- [[Session 018 - The Felling of a Dragon]]: fights Nightscale
+- [[Session 019 - A Game of Dice and Souls]]: falls trying to save Durkendin and the blind dwarves
+- [[Session 020 - Of Friends Old and New]]: climbs out of Khudrukhar with the Six
+- [[Session 021 - Back in Brindinford]]: agrees to join the Order of Freedom; blessed by the druids
+- [[Session 022 - The Day of Three Tests]]: passes the Order of Freedom's trial
+- [[Session 023 - The Road, the Coin and the Grave]]: sees a masked figure in the storm; carries three children of the destroyed grove to the Temple of Tyr
+- [[Session 024 - The Night Before Triboar]]: keeps her distance, carrying the loss of the grove; tells Petros what she saw in Akis
+- [[Session 025 - Masks on Masks on Masks]]: stays at the Lunar Star to set up a magical link for messages
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: refuses to leave Triboar without a reason; quarrels with Petros
+- [[Session 027 - The Dragon and the Brain]]: fights the crystal dragon; objects to skinning it
+- [[Session 028 - Homecoming]]: in Splendarrmornn; argues against walking into the Church of Shadow
 - [[Session 029 - The Descent into the Shadow]]: relives her lost animals; feels Sylvanus for the first time
 - [[Session 030 - Shar is Dead!]]: helps cleanse the Shadow Altar, collects six new mushroom species; her Barkskin gives Freiderikos blue dragon scales
 - [[Session 031 - The Fall of the Dragon!]]: gathers Underdark honey; brings Aradun back to life with Reincarnate
+- [[Session 032 - The Evil at Hand]]: finds a vial of gold-streaked "brass blood"; holds Arta when her memories return
 %% /auto:appearances %%
 
 ## Links
