@@ -17,6 +17,14 @@ tags:
 
 **Campaign** · set ten years after *[[Fate-Touched]]* · part of [[Campaigns]]
 
+## The story so far
+%% auto:summary %%
+> [!abstract]- In brief (spoilers, up to Session 32)
+> Six strangers shipwrecked in unknown lands became the Incredible Six. They freed Brindinford from a mind flayer, took back the fallen dwarven hold of Khudrukhar from the shadow dragoness Nightscale, and joined the Order of Freedom. Its first charge took Petros home to Splendarrmornn, where the Keepers of Secrets, a cult of shadow, had grown beneath the city. There the Six laid the dead of Tunnel No. 5 to rest, but Hecate the Prophet took the last piece she needed from Akis. In the Tower of the Eclipse Arta's lost memories returned and Mellaal rose to godhood on six thousand stolen souls; the Six killed Grukkag and defeated Sol' Goleth, while Hecate, Bjorn and Thalri escaped.
+>
+> → [[Old Shadows - The Story So Far|The whole story so far]]
+%% /auto:summary %%
+
 ## Player characters
 [[Aya]] · [[Thoriel]] · [[Petros]] · [[Arta]] · [[Aradun]] · [[Freiderikos]]
 
