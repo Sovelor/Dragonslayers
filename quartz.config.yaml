@@ -179,6 +179,14 @@ plugins:
           if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1;
           return (a.displayName || "").localeCompare(b.displayName || "", undefined, { numeric: true, sensitivity: "base" });
         }
+      # A hub sits next to its folder (Campaigns/Old Shadows.md + Campaigns/Old Shadows/), so the Explorer shows
+      # them as one folder entry. Clicking it opens the hub page, not the bare folder listing.
+      mapFn: >-
+        (node) => {
+          if (node.isFolder && node.data && node.data.slug === node.slugSegments.join("/")) {
+            Object.defineProperty(node, "slug", { get() { return this.slugSegments.join("/"); } });
+          }
+        }
     layout:
       position: left
       priority: 50
