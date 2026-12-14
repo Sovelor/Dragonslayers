@@ -61,9 +61,35 @@ To learn about herself.
 %% auto:appearances %%
 - [[Session 001 - Shipwrecked in Unknown Lands]]: survives the wreck of The Dragon Turtle with her brother Aradun; her holy power strikes the locathah as a Divine Smite
 - [[Session 002 - The Pearl Lighthouse]]: finishes the grick, turns the undead and helps subdue the demilich
+- [[Session 004 - Of Shadows, Silver, and the Six]]: in Brindinford with the party; the group names itself the Incredible Six
+- [[Session 005 - The Day the Bells Were Silenced]]: cures Squirm of lycanthropy
+- [[Session 006 - The Day After the Storm]]: fights the ogre mage's ambush
+- [[Session 007 - The Night After the Bell Rang]]: fights the hellfire at the temple of Tyr and the bone devils
+- [[Session 008 - The Last Goodbye]]: pulls a tadpole from Baron Eufimis's spine
+- [[Session 009 - On Leaving and Returning]]: all but heals Baron Eufimis
+- [[Session 010 - Whispers in the Deep]]: objects to the killing of the bound sentry
+- [[Session 011 - Here Rest the Warriors of Khudrukhar]]: fights in Khudrukhar's cemetery
+- [[Session 012 - Under the Zone of Truth]]: casts zone of truth and remove curse on Arta
+- [[Session 013 - Damp Stone and Old Sins]]: shuts down the duergar constructs with dispel magic
+- [[Session 014 - Not Alone This Time]]: rescues the blind dwarves with the Six
+- [[Session 015 - The Thirteenth Son]]: fights in Khudrukhar's throne room
+- [[Session 016 - The Forge Gitterháv]]: holds back the undead alone; helps destroy the cursed priest of Moradin
+- [[Session 017 - When the Darkness Fell]]: tries to wrestle Arta back
+- [[Session 018 - The Felling of a Dragon]]: kills Dimira with Aradun; rides Petros's head against Nightscale
+- [[Session 019 - A Game of Dice and Souls]]: offers herself to the demoness to save the others
+- [[Session 020 - Of Friends Old and New]]: talks with Sarmitar on the road
+- [[Session 021 - Back in Brindinford]]: agrees to join the Order of Freedom; learns about the trial from Sarmitar
+- [[Session 022 - The Day of Three Tests]]: passes the Order of Freedom's trial
+- [[Session 023 - The Road, the Coin and the Grave]]: her guard broken by the Prophet in the vision
+- [[Session 024 - The Night Before Triboar]]: feels a wrongness clinging to one of the coaches
+- [[Session 025 - Masks on Masks on Masks]]: stays at the Lunar Star with Thoriel
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: leaves Triboar with the party
+- [[Session 027 - The Dragon and the Brain]]: fights at the sacred site near Yartar
+- [[Session 028 - Homecoming]]: in Splendarrmornn; argues against walking into the Church of Shadow
 - [[Session 029 - The Descent into the Shadow]]: no answer from her goddess in the tunnels; confronts the Prophet
 - [[Session 030 - Shar is Dead!]]: cleanses the Shadow Altar and frees the 49 dwarves; recognises the otherworldly statue in Ereg Tal's tomb from the Prophet's vision
 - [[Session 031 - The Fall of the Dragon!]]: reactivates the Magic Circle Against Evil around the rift to the Shadowfell; holds Thoriel's hand through the Reincarnate
+- [[Session 032 - The Evil at Hand]]: prays to Allalme in anger and leads the way to the Tower of the Eclipse
 %% /auto:appearances %%
 
 ## Gallery

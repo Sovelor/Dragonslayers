@@ -57,7 +57,7 @@ A third flashback (Session 7): Saria, set against a younger, yellow tiefling by 
 
 On the road back to New Keep (Session 8) she finally admitted her flashbacks to the party. At the sect's prison, by a lava pit, she remembered Saria holding her face to a fire on the teacher's order ("You need to let go of your weaknesses. Don't waste the legacy of your blood."); on the way back, the teacher torturing her and telling her that emotions are useless. %% src:IF-S008 d6 %%
 
-In Session 14 the archdevil **Levistus**, imprisoned in ice, revealed that he is her father, and she remembered the names of the eight **Demonfey**, the children of the archdevils of the Nine Hells; she is "the Frozen Soul". Saria, whom she grew up calling her sister, is not her sister by blood: she is **Saria del'Ar Drageth**, "Iron", the daughter of Dispater, a fellow Demonfey raised under the same circumstances. Her mother was a gifted sun-elf evocation wizard of Myth Drannor who, with her parents and the king's advisors, made a pact with the archdevils to create half-elf, half-devil children; she became Levistus's wife. Her first child went mad with power and was killed; the second was Lenόre's brother **Nor**, whom Levistus says Lenόre killed. Her mother saw her as a tool, not a child, and gave her to the teacher when Myth Drannor fell. %% src:IF-S014 d7 %%
+In Session 14 the archdevil **Levistus**, imprisoned in ice, revealed that he is her father, and she remembered the names of the eight **Daemonfaey**, the children of the archdevils of the Nine Hells; she is "the Frozen Soul". Saria, whom she grew up calling her sister, is not her sister by blood: she is **Saria del'Ar Drageth**, "Iron", the daughter of Dispater, a fellow Daemonfaey raised under the same circumstances. Her mother was a gifted sun-elf evocation wizard of Myth Drannor who, with her parents and the king's advisors, made a pact with the archdevils to create half-elf, half-devil children; she became Levistus's wife. Her first child went mad with power and was killed; the second was Lenόre's brother **Nor**, whom Levistus says Lenόre killed. Her mother saw her as a tool, not a child, and gave her to the teacher when Myth Drannor fell. %% src:IF-S014 d7 %%
 
 ## Goals & fears
 **Goals:** to regain her lost memory, to taste all the pastry she can, and to read as many books as possible.
@@ -71,10 +71,10 @@ In Session 14 the archdevil **Levistus**, imprisoned in ice, revealed that he is
 - [[Grafin]]: friend
 - **Skythane:** the group's friendly griffin pet
 - **Enemy:** her old teacher
-- **Levistus:** her father, an archdevil imprisoned in ice in the Prison of the Divided Maw; he has often spoken through [[Oscar]], asks her to free him and warns her not to trust "her" (Session 14) %% src:IF-S014 d13 %%
+- **Levistus:** her father, an archdevil imprisoned in ice in the Prison of the Divided Ire; he has often spoken through [[Oscar]], asks her to free him and warns her not to trust "her" (Session 14) %% src:IF-S014 d13 %%
 - **Her mother:** a sun-elf evocation wizard of Myth Drannor, Levistus's wife, who saw her as a tool rather than a child and gave her to her teacher when the city fell (Session 14) %% src:IF-S014 d14 %%
 - **Nor:** her brother, born shortly before her; Levistus says she killed him, and she does not know whether because she had to or because she wanted to (Session 14) %% src:IF-S014 d15 %%
-- **The Demonfey:** her other "siblings", the children of the archdevils, whom Levistus offers to help her eliminate (Session 14) %% src:IF-S014 d16 %%
+- **The Daemonfaey:** her other "siblings", the children of the archdevils, whom Levistus offers to help her eliminate (Session 14) %% src:IF-S014 d16 %%
 
 ## Notable items
 - **Small signet ring:** unknown origin and properties
@@ -93,7 +93,7 @@ In Session 14 the archdevil **Levistus**, imprisoned in ice, revealed that he is
 - [[Session 007 - The Cursed Shield and the Broom]]: has a flashback of Saria incinerating a younger tiefling on the teacher's order; distracts Toby with a late-night snack while Nyra touches the shield
 - [[Session 008 - Finding the Sect's Prison]]: admits her flashbacks to the party; her icy magic helps against the skeletons; two more flashbacks of Saria and the teacher
 - [[Session 012 - The Ritual of the Flame]]: steps forward and hurls a ray of lightning at a demon; intimidates the servant boys in the stables to help them, and feels guilty afterwards
-- [[Session 014 - Fire and Ice]]: revisits her memory of the cursed book, meets Mellal and her father Levistus, and remembers the eight Demonfey and her mother; wakes in a frozen fury
+- [[Session 014 - Fire and Ice]]: revisits her memory of the cursed book, meets [[Mellaal]] and her father Levistus, and remembers the eight Daemonfaey and her mother; wakes in a frozen fury
 %% /auto:appearances %%
 
 ## Links

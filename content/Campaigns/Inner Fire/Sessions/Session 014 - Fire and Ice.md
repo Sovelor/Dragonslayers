@@ -28,11 +28,11 @@ The guard's headquarters were busy and on high alert. In his office the Company 
 
 At the inn, **the Golden Hat**, so many people wanted to meet and thank them, and the innkeeper used it so eagerly to draw more customers, that staying there was impossible. The Company took some supplies and went back to the manor. Over dinner they talked about the last two days: their thoughts, theories and worries, and where to go next. Helmund asked to go with them on his journey to restore his family's honour and the lost souls of his siblings, and the Company accepted him. He went to pray while the others tried to sleep.
 
-[[Lenor|Lenόre]] wanted to revisit her memory of the incident with the book. [[Oscar]] told her to stay calm, since it was only a memory and nothing in her head could truly harm her. She saw herself holding the book and opening it. Strange words danced across the pages, making no sense, until one word formed: **Mellal**. A strange, unfamiliar voice whispered it in one ear; in the other, at the same moment, Oscar spoke it too, but not in his own voice: one familiar and strange at once. She found herself again in the place she had seen before, a dark, empty void with only water underfoot, and in front of her the three women. They looked so alike that they had to be sisters: triplets, half-elven and beautiful.
+[[Lenor|Lenόre]] wanted to revisit her memory of the incident with the book. [[Oscar]] told her to stay calm, since it was only a memory and nothing in her head could truly harm her. She saw herself holding the book and opening it. Strange words danced across the pages, making no sense, until one word formed: [[Mellaal]]. A strange, unfamiliar voice whispered it in one ear; in the other, at the same moment, Oscar spoke it too, but not in his own voice: one familiar and strange at once. She found herself again in the place she had seen before, a dark, empty void with only water underfoot, and in front of her the three women. They looked so alike that they had to be sisters: triplets, half-elven and beautiful.
 
-The first was Pandora, this time not in flames: pale skin and long blond hair. She looked at Lenόre with rage; her eyes turned red, she began to smoke and burst into flames again. "Fire from the Abyss!", said Oscar in that strange voice. The second was very beautiful, with long black hair, a cloak of leaves and purple eyes shining in the thick darkness around her; she held a staff with a purple gem and looked at Lenόre with pity. "**Shadowell**'s darkness," Oscar went on. The third stood with her back turned and turned slowly, her red hair covering almost all her face. She looked drenched in blood, and droplets could be heard falling. She held a sphere that seemed filled with blood, and her blood-red eyes looked at Lenόre with a hatred that frightened her. Oscar froze, unable to take his eyes off the sphere: "No… impossible. It cannot be." The woman called Lenόre "the traitor's daughter". "Blood from the Nine Hells," said Oscar, and the woman answered him: "Yes, **Levistus**. It is me." Oscar told Lenόre that she was in danger and had to leave at once. Behind the three women a thick black mist rose and a female figure emerged: a beautiful elf with green eyes and deer horns, in armour of dragon scales like the second woman's and a cloak of leaves whose inside looked like the whole night sky, full of darkness and stars. The three women knelt before her and called her mother. She reached out her hand to Lenόre: "I am Mellal."
+The first was Pandora, this time not in flames: pale skin and long blond hair. She looked at Lenόre with rage; her eyes turned red, she began to smoke and burst into flames again. "Fire from the Abyss!", said Oscar in that strange voice. The second was very beautiful, with long black hair, a cloak of leaves and purple eyes shining in the thick darkness around her; she held a staff with a purple gem and looked at Lenόre with pity. "**Shadowfell**'s darkness," Oscar went on. The third stood with her back turned and turned slowly, her red hair covering almost all her face. She looked drenched in blood, and droplets could be heard falling. She held a sphere that seemed filled with blood, and her blood-red eyes looked at Lenόre with a hatred that frightened her. Oscar froze, unable to take his eyes off the sphere: "No… impossible. It cannot be." The woman called Lenόre "the traitor's daughter". "Blood from the Nine Hells," said Oscar, and the woman answered him: "Yes, **Levistus**. It is me." Oscar told Lenόre that she was in danger and had to leave at once. Behind the three women a thick black mist rose and a female figure emerged: a beautiful elf with green eyes and deer horns, in armour of dragon scales like the second woman's and a cloak of leaves whose inside looked like the whole night sky, full of darkness and stars. The three women knelt before her and called her mother. She reached out her hand to Lenόre: "I am Mellaal."
 
-An icy cold hand grabbed Lenόre's shoulder and dragged her away. Turning, she saw a man imprisoned inside ice, looking at her: Levistus, her father. In a flash she remembered eight names: the **Demonfey**, her other "siblings", each the child of an archdevil of the Nine Hells:
+An icy cold hand grabbed Lenόre's shoulder and dragged her away. Turning, she saw a man imprisoned inside ice, looking at her: Levistus, her father. In a flash she remembered eight names: the **Daemonfaey**, her other "siblings", each the child of an archdevil of the Nine Hells:
 - **Kaelar Varthix**, the Flame of War, son of Bel
 - **Saria del'Ar Drageth**, Iron, daughter of Dispater
 - **Seralith Vaeryn**, Golden Blood, daughter of Mammon
@@ -56,9 +56,9 @@ Back at Vael's house, he and Lenόre examined the cursed book and Bergen's remai
 1. Helmund calms a vengeful crowd and saves the captured guard and the arrested children
 2. The Company reports to Nestor Kirsten, with Helmund's father present; Nestor asks them to investigate the burned grove near the city
 3. Thanked by crowds at the Golden Hat, they go back to the manor; Helmund joins the Company to restore his family's honour and his siblings' souls
-4. In her memory of the book, Lenόre hears the name Mellal and sees the three sister women again; Oscar speaks with a strange voice and is called Levistus
-5. Mellal, the mother of the three women, appears and introduces herself
-6. Levistus, imprisoned in ice, reveals he is Lenόre's father; she remembers the eight Demonfey
+4. In her memory of the book, Lenόre hears the name Mellaal and sees the three sister women again; Oscar speaks with a strange voice and is called Levistus
+5. Mellaal, the mother of the three women, appears and introduces herself
+6. Levistus, imprisoned in ice, reveals he is Lenόre's father; she remembers the eight Daemonfaey
 7. Levistus gives her the memory of her mother and of the pact of Myth Drannor
 8. Helmund sees Oscar whispering to the sleeping Lenόre; she wakes in a frozen fury, then remembers nothing
 9. Vael sends the Company to the Order of Freedom in Baldur's Gate to find Garpask
@@ -70,18 +70,18 @@ Back at Vael's house, he and Lenόre examined the cursed book and Bergen's remai
 - **Lord Vandrik Staufen**, Helmund's father: present at Nestor's office
 - [[Helmund]]: speaks to the crowd twice, gives up his titles and joins the Company
 - [[Oscar]]: speaks with a voice not his own, and is called **Levistus**
-- **Levistus**: an archdevil, Lord of the fifth layer of the Nine Hells (Lenόre's player); Lenόre's father, imprisoned in ice in the **Prison of the Divided Maw**
-- **Mellal**: the mysterious woman from the cursed book; mother of the three women
+- **Levistus**: an archdevil, Lord of the fifth layer of the Nine Hells (Lenόre's player); Lenόre's father, imprisoned in ice in the **Prison of the Divided Ire**
+- [[Mellaal]]: the mysterious woman from the cursed book; mother of the three women
 - [[Pandora]] and two other women, her sisters, in Lenόre's vision
 - **Vael**: helps the Company, writes them a letter of recommendation
 - **Scoldris Emberfist**: a fire genasi, Nyra's best friend from the monastery
-- *Mentioned:* [[Bergen]], Lady Elzbeth, [[Garpask Losark|Garpask]], [[Lady Lavern]], [[Sovelor]], **Asmodeus**, **Nor**, the Demonfey
+- *Mentioned:* [[Bergen]], Lady Elzbeth, [[Garpask Losark|Garpask]], [[Lady Lavern]], [[Sovelor]], **Asmodeus**, **Nor**, the Daemonfaey
 
 ## Places
 - **Brost**: the main square, the guard's headquarters, the Golden Hat inn, Vael's house
 - **Staufen Manor**
 - An empty, dark place inside the cursed book (Lenόre's vision)
-- The **Prison of the Divided Maw**, Levistus's prison (vision)
+- The **Prison of the Divided Ire**, Levistus's prison (vision)
 - *Mentioned:* the burned grove near the city · Baldur's Gate · Myth Drannor · the castle city of **the Bellmonds** in the North
 
 ## Fights
@@ -94,7 +94,7 @@ Back at Vael's house, he and Lenόre examined the cursed book and Bergen's remai
 - [ ] Investigate the grove near the city that was destroyed by fire (Nestor)
 - [ ] Go to the Order of Freedom's branch in Baldur's Gate and find Garpask (Vael)
 - [ ] Find the remaining Dragonslayers and Lady Lavern in the North, to free Levistus (Levistus)
-- [ ] Who are Mellal and her three daughters, and what is the blood in the sphere?
+- [ ] Who are Mellaal and her three daughters, and what is the blood in the sphere?
 - [ ] What happened to Vael and the cursed book in the fire?
 - [ ] Brost will elect a council (Helmund)
 - [ ] Find Bergen and free the souls of the six Staufen siblings (Helmund's oath)
@@ -119,7 +119,7 @@ Back at Vael's house, he and Lenόre examined the cursed book and Bergen's remai
 > **Lenόre:** And where is Sovelor now?
 > **Levistus:** Vanished. He was the son of Asmodeus.
 > **Lenόre:** And why would they help me? Everywhere I go people are scared and look at me in a bad way.
-> **Levistus:** That is the difficult part. That particular group hunts the Demonfey.
+> **Levistus:** That is the difficult part. That particular group hunts the Daemonfaey.
 > **Lenόre:** Then I don't want to go.
 > **Levistus:** If you choose to become the person you want to be, perhaps they will accept you.
 > **Lenόre:** Why do they call you traitor?
@@ -150,8 +150,8 @@ Back at Vael's house, he and Lenόre examined the cursed book and Bergen's remai
 > "The traitor's daughter!"
 > — the woman drenched in blood, to Lenόre
 
-> "I am Mellal"
-> — Mellal
+> "I am Mellaal"
+> — Mellaal
 
 > "No..it cannot be.. imposible"
 > — Levistus (as Oscar), staring at the sphere of blood

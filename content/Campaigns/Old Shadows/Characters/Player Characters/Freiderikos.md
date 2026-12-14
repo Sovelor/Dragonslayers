@@ -42,7 +42,7 @@ Having grown up in sheltered, accommodating Haston, he is remarkably gullible: h
 ## Background
 Freiderikos Nerasimis was born in Haston, a small farming village of rolling green hills, plentiful harvests and remarkably pleasant people. His parents adored him, his neighbours encouraged him, and even the village's grumpiest residents could not stay cross in his presence. Unknown to him, an ancient blue dragon watches over Haston: it is his distant ancestor, and the villagers, well aware of it, made it their shared duty to give him an exceptionally happy childhood. They genuinely loved the boy, but the thought of displeasing an ancient dragon added considerable motivation. Freiderikos never suspected a thing.
 From an early age he showed two extraordinary talents: a magnificent singing voice and an instinctive mastery of magic. Lightning danced between his fingers and thunder answered him; to him magic was music, and thunder simply the sky applauding. His ancestor hoped this power would make a mighty, ambitious sorcerer worthy of its bloodline, and was considerably less delighted when he used it to entertain children at a village festival. He embraced the teachings of **Tymora**, Lady Luck, believing that fortune favours the bold.
-Inspired by heroic ballads, he decided to become a hero himself. When troubling rumours came from Brindinford, of sinister creatures and demons threatening its people, he set off at once, only to find that the town had already been saved: the Incredible Six had defeated a terrible mind flayer and the demonic forces. Learning that they had gone on to the ancient dwarven stronghold of Khudrukhar, he followed them and met them inside Khudrukhar, the day after they had slain **Nightscale**, the Shadow Dragoness, at a terrible price: Thraldour had survived in body, but his mind was shattered. Starstruck and a little shaken, Freiderikos offered them his friendship, his magic and his talents, and joined the Incredible Six, taking Thraldour's place.
+Inspired by heroic ballads, he decided to become a hero himself. When troubling rumours came from Brindinford, of sinister creatures and demons threatening its people, he set off at once, only to find that the town had already been saved: the Incredible Six had defeated a terrible mind flayer and the demonic forces. Learning that they had gone on to the ancient dwarven stronghold of Khudrukhar, he followed them and met them inside Khudrukhar, the day after they had slain [[Nightscale]], the Shadow Dragoness, at a terrible price: Thraldour had survived in body, but his mind was shattered. Starstruck and a little shaken, Freiderikos offered them his friendship, his magic and his talents, and joined the Incredible Six, taking Thraldour's place.
 
 > [!info] Where he met the party
 > Freiderikos met the Six inside Khudrukhar, the day after they slew Nightscale, the Shadow Dragoness. His profile and Petros's tell the same events, each from its own point of view; the DM confirms both are correct.
@@ -83,6 +83,15 @@ He has never had much reason to be afraid. His greatest fear is failing those wh
 
 ## Appearances
 %% auto:appearances %%
+- [[Session 020 - Of Friends Old and New]]: first appearance: meets the Six in Khudrukhar with Sarmitar and helps bring down a beholder
+- [[Session 021 - Back in Brindinford]]: sings at the Sharp-Blade Inn; joins the Order of Freedom at once
+- [[Session 022 - The Day of Three Tests]]: passes the Order of Freedom's trial
+- [[Session 023 - The Road, the Coin and the Grave]]: sees the grove destroyed; Petros tells him to remember today
+- [[Session 024 - The Night Before Triboar]]: on the road to Triboar with the party (Petros's journal)
+- [[Session 025 - Masks on Masks on Masks]]: in Triboar disguised as a merchant
+- [[Session 026 - Yesterday was Tuesday, Today it's Wednesday]]: "Yesterday was Tuesday. Today it's Wednesday."
+- [[Session 027 - The Dragon and the Brain]]: flies and turns the fight with lightning and thunder; nearly killed
+- [[Session 028 - Homecoming]]: in Splendarrmornn; resolves to go to the Church of Shadow
 - [[Session 029 - The Descent into the Shadow]]: rescues half the party from a shadow ooze with *Regroup*
 - [[Session 030 - Shar is Dead!]]: new lightning powers against the Elder Shadow Elemental; grows blue dragon scales under Thoriel's Barkskin
 - [[Session 031 - The Fall of the Dragon!]]: sings out his feelings; finishes Kupra off with his magic missiles

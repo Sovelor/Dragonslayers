@@ -31,6 +31,8 @@ One of the four figures who followed the Six into the altar chamber in Session 2
 
 The youngest daughter of the Pickaxeson family and sister of Rockgar ([[Petros]]), in her final year at the **School of Magic of Splendarrmornn** (the College of Transmutation). She idolises Rockgar and wants to follow in his footsteps. She is now a follower of [[Hecate the Prophet|Hecate]], the Prophet of the Shadow: the grief of losing Rockgar, and the Prophet's prophecy that he would come back to her, led her to join the **Keepers of Secrets**. She is now one of Hecate's most faithful followers.
 
+In Session 28 she told Petros that Shar has been dead for ten years but Loss remains, and that the Keepers of Secrets gather the remnants of divine shadow for a new goddess of Loss, Mellaal. %% src:OS-S028 d12 %%
+
 ## Appearance
 Thalri lacks the rough, warlike look of most of her kin from Splendarrmornn: her appearance reflects a woman who has given her life to the secrets of magic, of knowledge and of ancient rituals. She stands a little taller than the average dwarf woman. Her body is sturdy and compact, as befits her origin, but without a warrior's dense muscle. Her face is round, with strong cheekbones and stern lines around the mouth, and her skin is pale for a dwarf. Her eyes are perhaps her most striking feature: deep, dark and almost black, they seem to swallow the light rather than reflect it. Her hair is dark brown, nearly black, cut to a middling length so that it does not get in her way, with early grey strands from her contact with powerful and dangerous magical forces.
 
@@ -67,7 +69,11 @@ She fears nothing: she is free of hope and of pain, and so she has nothing left 
 - **The Amulet of the Eclipse**
 
 ## Appearances
+%% auto:appearances %%
+- [[Session 028 - Homecoming]]: greets her brother as the Prophet foretold, asks him to bring Akis to the Church of Shadow, then leaves through the shadows
 - [[Session 029 - The Descent into the Shadow]]: appears at the Shadow Altar beside the Prophet
+- [[Session 032 - The Evil at Hand]]: at the ritual at the Tower of the Eclipse; leaves afterwards
+%% /auto:appearances %%
 
 ## Gallery
 ![[Characters - Thalri 2.png|400]]

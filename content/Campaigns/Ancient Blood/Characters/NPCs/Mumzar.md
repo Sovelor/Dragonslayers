@@ -24,7 +24,10 @@ movedFrom:
 Welcomed the party to the island and told them that [[Vanthus Vander]] had been visiting often with [[Rowyn|Rowyn Kellani]], who introduced herself as his wife.
 
 ## Appearances
+%% auto:appearances %%
 - [[Session 013 - The Vander Legacy]]: met on Terraknian Island
+- [[Session 014 - Vanthus's Trap]]: mentioned: has no access to the Vander vault
+%% /auto:appearances %%
 
 ## Links
 - [[Ancient Blood]] · [[Terraknian Island]]

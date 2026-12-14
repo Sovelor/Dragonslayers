@@ -83,7 +83,7 @@ Before anyone could fight, Hecate stunned them all, took Petros's familiar [[Aki
 ## Open threads
 - [ ] Rescue Ruby
 - [ ] Bring Thalri back
-- [ ] Protect Splendarrmornn and its King, Tharek Ammarindar, from the Prophet's forces
+- [ ] Protect Splendarrmornn and its King, Thorek Amarindar, from the Prophet's forces
 - [ ] The Prophet has her last component: what happens now?
 - [ ] What did Hecate show Aya about who she is and what she wants?
 - [ ] Why does Hecate call Petros "Rockgar"?

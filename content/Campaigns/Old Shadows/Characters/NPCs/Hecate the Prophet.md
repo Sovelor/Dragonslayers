@@ -31,8 +31,13 @@ A tall woman with violet skin, pointed ears and long black hair, wearing sleek b
 ## Appearances
 %% auto:appearances %%
 - [[Session 002 - The Mausoleum of Brook Hollow|NB · Session 002 - The Mausoleum of Brook Hollow]]: named as the Prophet who gave Kor's sword (mentioned)
+- [[Session 023 - The Road, the Coin and the Grave]]: comes to the Sharp-Blade Inn, mocks the Six and gives Petros a prophecy of a black wave
+- [[Session 024 - The Night Before Triboar]]: mentioned: Thoriel's fury at the destruction of the grove
+- [[Session 025 - Masks on Masks on Masks]]: mentioned: the Six tell the Order about her
+- [[Session 028 - Homecoming]]: in Thalri's memories, wins Thalri on the walls of Splendarrmornn and leads her to the altar beneath Tunnel No. 5
 - [[Session 029 - The Descent into the Shadow]]: takes the shadow from Akis and spares the Six
 - [[Session 030 - Shar is Dead!]]: leaves Tunnel No. 5 with her companions after taking the last component
+- [[Session 032 - The Evil at Hand]]: leads the ritual at the Tower of the Eclipse, opening five portals; Mellaal's daughter, with her two sisters; leaves through her portal with Bjorn and Thalri
 %% /auto:appearances %%
 
 ## Links
